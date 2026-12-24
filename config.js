@@ -5,10 +5,10 @@
 const CONFIG = {
 
   // ① 你的學號
-  學號: "請填入學號",
+  學號: "TTTT",
 
   // ② 你的 App 名稱（會顯示在網頁最上方）
-  App名稱: "我的 AI 小幫手",
+  App名稱: "Yvonne _ AI 小幫手",
 
   // ③ Teachable Machine 的模型連結
   //    範例："https://teachablemachine.withgoogle.com/models/xxxxxxxxx/"
